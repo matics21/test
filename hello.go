@@ -88,6 +88,6 @@ func readEmployeeID(reader *bufio.Reader) (string, error) {
 			return employeeID, nil
 		}
 
-		fmt.Println("Employee ID cannot be empty.")
+		fmt.Println("Employee id cannot be empty.")
 	}
 }
