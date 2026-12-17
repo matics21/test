@@ -58,7 +58,7 @@ func main() {
 
 	worked := workDuration - lunchBreak
 	if worked < 0 {
-		fmt.Fprintln(os.Stderr, "Time between clock-in and clock-out must be at least 1 hour to account for lunch.")
+		fmt.Fprintln(os.Stderr, "TIME between clock-in and clock-out must be at least 1 hour to account for lunch.")
 		os.Exit(1)
 	}
 
@@ -72,7 +72,7 @@ func main() {
 	} else {
 		fmt.Println("Lunch break: 1 hour")
 	}
-	fmt.Printf("Time worked (after lunch): %d hours and %d minutes\n", hours, minutes)
+	fmt.Printf("Time working (after lunch): %d hours and %d minutes\n", hours, minutes)
 }
 
 func readEmployeeID(reader *bufio.Reader) (string, error) {
@@ -80,7 +80,7 @@ func readEmployeeID(reader *bufio.Reader) (string, error) {
 		fmt.Print("Employee ID: ")
 		input, err := reader.ReadString('\n')
 		if err != nil && len(input) == 0 {
-			return "", fmt.Errorf("could not read employee ID: %w", err)
+			return "", fmt.Errorf("could not read EMPLOYEE ID: %w", err)
 		}
 
 		employeeID := strings.TrimSpace(input)
